@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      display: flex; justify-content: center; align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container {
+      width: 100%; max-width: 400px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .input-area {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    input:focus {
+      outline: none;
+      border-color: #888;
+    }
+    button {
+      padding: 12px;
+      border: 1px solid #333;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover { background-color: #f5f5f5; }
+    button:active { transform: translateY(1px); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+    <div class="input-area">
+      <input id="username" type="text" placeholder="Enter your name">
+      <input id="password" type="password" placeholder="Enter your password">
+      <button onclick="login()">Login</button>
+    </div>
+  </div>
+
+  <script>
+    async function login() {
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (!username || !password) {
+        alert("Please enter both name and password");
+        return;
+      }
+
+      try {
+        const response = await fetch("/webhook/538eace6-d6fe-408b-8b83-e279ba8d48de", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ username: username, password: password })
+        });
+
+        const data = await response.json();
+
+        if (response.ok && data.status === "success") {
+          // ✅ redirect to chat page with username
+          window.location.href = "/chat?username=" + encodeURIComponent(username);
+        } else {
+          // ❌ show error message
+          alert(data.message || "Credentials do not match");
+        }
+      } catch (err) {
+        console.error(err);
+        alert("Credentials do not match");
+      }
+    }
+  </script>
+</body>
+</html>

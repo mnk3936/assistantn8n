@@ -1,0 +1,884 @@
+2025-10-01 11:13:34 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-01 11:13:34 INFO: [33mPress CTRL+C to quit[0m
+2025-10-01 11:13:34 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:13:36 WARNING:  * Debugger is active!
+2025-10-01 11:13:36 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gitdb\\db\\pack.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gitdb\\db\\git.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gitdb\\db\\ref.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\cmd.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\repo\\__init__.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\repo\\base.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\remote.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\util.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\index\\__init__.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\index\\typ.py', reloading
+2025-10-01 11:13:36 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\index\\base.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gitdb\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\googleapiclient\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gunicorn\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gym\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gym\\core.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gym\\spaces\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gym\\spaces\\space.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gym\\envs\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gym\\envs\\registration.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gym_notices\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\h11\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\h11\\_connection.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\h11\\_events.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\h11\\_state.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\h11\\_util.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\_api.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\_async\\__init__.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\_async\\interfaces.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\_async\\connection_pool.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\_async\\http2.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\_async\\http11.py', reloading
+2025-10-01 11:13:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\httpcore\\_async\\connection.py', reloading
+2025-10-01 11:13:37 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:13:39 WARNING:  * Debugger is active!
+2025-10-01 11:13:39 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:13:39 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\image_classification.py', reloading
+2025-10-01 11:13:39 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\image_segmentation.py', reloading
+2025-10-01 11:13:39 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\image_to_image.py', reloading
+2025-10-01 11:13:39 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\image_to_text.py', reloading
+2025-10-01 11:13:39 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\image_to_video.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\object_detection.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\table_question_answering.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\question_answering.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\sentence_similarity.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\summarization.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\text2text_generation.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\text_classification.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\text_generation.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\text_to_audio.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\text_to_image.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\text_to_speech.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\text_to_video.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\token_classification.py', reloading
+2025-10-01 11:13:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\huggingface_hub\\inference\\_generated\\types\\translation.py', reloading
+2025-10-01 11:13:40 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:13:45 WARNING:  * Debugger is active!
+2025-10-01 11:13:45 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:13:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\joblib\\parallel.py', reloading
+2025-10-01 11:13:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\joblib\\_cloudpickle_wrapper.py', reloading
+2025-10-01 11:13:46 INFO: 127.0.0.1 - - [01/Oct/2025 11:13:46] "GET / HTTP/1.1" 200 -
+2025-10-01 11:13:46 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\json5\\__init__.py', reloading
+2025-10-01 11:13:46 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\json5\\lib.py', reloading
+2025-10-01 11:13:46 INFO: 127.0.0.1 - - [01/Oct/2025 11:13:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-01 11:13:47 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:13:50 WARNING:  * Debugger is active!
+2025-10-01 11:13:50 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:13:50 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\async_client.py', reloading
+2025-10-01 11:13:50 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\client.py', reloading
+2025-10-01 11:13:50 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\evaluation\\__init__.py', reloading
+2025-10-01 11:13:50 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\evaluation\\_arunner.py', reloading
+2025-10-01 11:13:50 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\evaluation\\_runner.py', reloading
+2025-10-01 11:13:50 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\evaluation\\evaluator.py', reloading
+2025-10-01 11:13:51 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\run_helpers.py', reloading
+2025-10-01 11:13:51 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\run_trees.py', reloading
+2025-10-01 11:13:51 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\testing\\_internal.py', reloading
+2025-10-01 11:13:51 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\langsmith\\utils.py', reloading
+2025-10-01 11:13:51 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\__init__.py', reloading
+2025-10-01 11:13:51 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:13:54 WARNING:  * Debugger is active!
+2025-10-01 11:13:54 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:13:54 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\nomic\\__init__.py', reloading
+2025-10-01 11:13:54 INFO: login started
+2025-10-01 11:13:54 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\notebook\\__init__.py', reloading
+2025-10-01 11:13:55 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\notebook_shim\\__init__.py', reloading
+2025-10-01 11:13:55 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy\\_typing\\_extended_precision.py', reloading
+2025-10-01 11:13:56 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:13:59 WARNING:  * Debugger is active!
+2025-10-01 11:13:59 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone\\db_control\\models\\pod_spec.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone\\db_control\\types\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone\\db_control\\types\\configure_index_embed.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone\\db_control\\types\\create_index_for_model_embed.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone\\pinecone.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone\\pinecone_asyncio.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone_plugin_interface\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone_plugin_interface\\actions\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone_plugin_interface\\actions\\discover_plugins.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone_plugin_interface\\actions\\discover_namespace_packages.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone_plugin_interface\\actions\\installation.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pinecone_plugin_interface\\actions\\load_and_install.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pip\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pkg_resources\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\plotly\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\postgres\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\progressbar\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\exposition.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\asgi.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\gc_collector.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\metrics.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\metrics_core.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\platform_collector.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\process_collector.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\prometheus_client\\registry.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\propcache\\__init__.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\propcache\\api.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\propcache\\_helpers.py', reloading
+2025-10-01 11:13:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\proto\\__init__.py', reloading
+2025-10-01 11:14:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\proto\\enums.py', reloading
+2025-10-01 11:14:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\proto\\fields.py', reloading
+2025-10-01 11:14:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\proto\\marshal\\__init__.py', reloading
+2025-10-01 11:14:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\proto\\marshal\\marshal.py', reloading
+2025-10-01 11:14:00 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:03 WARNING:  * Debugger is active!
+2025-10-01 11:14:03 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:03 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\__init__.py', reloading
+2025-10-01 11:14:03 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\adapters\\__init__.py', reloading
+2025-10-01 11:14:03 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\adapters\\ssl.py', reloading
+2025-10-01 11:14:03 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\adapters\\source.py', reloading
+2025-10-01 11:14:03 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\auth\\guess.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\multipart\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\multipart\\encoder.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\multipart\\decoder.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\streaming_iterator.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests_toolbelt\\utils\\user_agent.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rsa\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rsa\\key.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rsa\\pkcs1.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\cluster\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\conftest.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\constants\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\constants\\_codata.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\constants\\_constants.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\datasets\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\datasets\\_fetchers.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\datasets\\_download_all.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\datasets\\_utils.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\differentiate\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\differentiate\\_differentiate.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\fft\\__init__.py', reloading
+2025-10-01 11:14:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\fft\\_basic.py', reloading
+2025-10-01 11:14:04 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:07 WARNING:  * Debugger is active!
+2025-10-01 11:14:07 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\misc\\__init__.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\__init__.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\_support_alternative_backends.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\_ndimage_api.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\_filters.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\_fourier.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\_interpolation.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\_measurements.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\ndimage\\_morphology.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\odr\\__init__.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\odr\\_odrpack.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\odr\\_models.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\__init__.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\_optimize.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\_minimize.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\_root.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\_root_scalar.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\_minpack_py.py', reloading
+2025-10-01 11:14:07 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\_zeros_py.py', reloading
+2025-10-01 11:14:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\optimize\\_nonlin.py', reloading
+2025-10-01 11:14:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\signal\\__init__.py', reloading
+2025-10-01 11:14:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\signal\\_waveforms.py', reloading
+2025-10-01 11:14:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\signal\\_spline_filters.py', reloading
+2025-10-01 11:14:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\signal\\_filter_design.py', reloading
+2025-10-01 11:14:08 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:10 WARNING:  * Debugger is active!
+2025-10-01 11:14:10 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\stats\\_hypotests.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\stats\\_sensitivity_analysis.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\stats\\_survival.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\version.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\__config__.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\__init__.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\__init__.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\backend.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\cross_encoder\\__init__.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\cross_encoder\\CrossEncoder.py', reloading
+2025-10-01 11:14:10 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\cross_encoder\\model_card.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\cross_encoder\\trainer.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\cross_encoder\\training_args.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\datasets\\__init__.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\datasets\\ParallelSentencesDataset.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\datasets\\SentencesDataset.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\LoggingHandler.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\model_card.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\quantization.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\readers\\__init__.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\readers\\InputExample.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\sampler.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\SentenceTransformer.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\similarity_functions.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\sparse_encoder\\__init__.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\sparse_encoder\\SparseEncoder.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\sparse_encoder\\model_card.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\sparse_encoder\\trainer.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\sparse_encoder\\training_args.py', reloading
+2025-10-01 11:14:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sentence_transformers\\trainer.py', reloading
+2025-10-01 11:14:11 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:14 WARNING:  * Debugger is active!
+2025-10-01 11:14:14 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\__init__.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\retry.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\nap.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\stop.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\wait.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\before.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\after.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\before_sleep.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tenacity\\asyncio\\__init__.py', reloading
+2025-10-01 11:14:14 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\terminado\\__init__.py', reloading
+2025-10-01 11:14:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\terminaltables\\__init__.py', reloading
+2025-10-01 11:14:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tiktoken\\__init__.py', reloading
+2025-10-01 11:14:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tiktoken\\core.py', reloading
+2025-10-01 11:14:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tiktoken\\model.py', reloading
+2025-10-01 11:14:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tiktoken\\registry.py', reloading
+2025-10-01 11:14:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tinycss2\\__init__.py', reloading
+2025-10-01 11:14:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\torch\\__init__.py', reloading
+2025-10-01 11:14:15 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:17 WARNING:  * Debugger is active!
+2025-10-01 11:14:17 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\aimv2\\__init__.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\aimv2\\configuration_aimv2.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\aimv2\\modeling_aimv2.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\albert\\__init__.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\albert\\configuration_albert.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\albert\\modeling_albert.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\albert\\modeling_flax_albert.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\albert\\modeling_tf_albert.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\albert\\tokenization_albert.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\albert\\tokenization_albert_fast.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\align\\__init__.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\align\\configuration_align.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\align\\modeling_align.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\align\\processing_align.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\altclip\\__init__.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\altclip\\configuration_altclip.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\altclip\\modeling_altclip.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\altclip\\processing_altclip.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\arcee\\__init__.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\arcee\\configuration_arcee.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\arcee\\modeling_arcee.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\aria\\__init__.py', reloading
+2025-10-01 11:14:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\aria\\configuration_aria.py', reloading
+2025-10-01 11:14:18 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:20 WARNING:  * Debugger is active!
+2025-10-01 11:14:20 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:20 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert\\tokenization_bert.py', reloading
+2025-10-01 11:14:20 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert\\tokenization_bert_fast.py', reloading
+2025-10-01 11:14:20 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert\\tokenization_bert_tf.py', reloading
+2025-10-01 11:14:20 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert_generation\\__init__.py', reloading
+2025-10-01 11:14:20 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert_generation\\configuration_bert_generation.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert_generation\\modeling_bert_generation.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert_generation\\tokenization_bert_generation.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert_japanese\\__init__.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bert_japanese\\tokenization_bert_japanese.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bertweet\\__init__.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bertweet\\tokenization_bertweet.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\big_bird\\__init__.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\big_bird\\configuration_big_bird.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\big_bird\\modeling_big_bird.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\big_bird\\modeling_flax_big_bird.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\big_bird\\tokenization_big_bird.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\big_bird\\tokenization_big_bird_fast.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bigbird_pegasus\\__init__.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bigbird_pegasus\\configuration_bigbird_pegasus.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bigbird_pegasus\\modeling_bigbird_pegasus.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\biogpt\\__init__.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\biogpt\\configuration_biogpt.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\biogpt\\modeling_biogpt.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\biogpt\\tokenization_biogpt.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bit\\__init__.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bit\\configuration_bit.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bit\\image_processing_bit.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bit\\image_processing_bit_fast.py', reloading
+2025-10-01 11:14:21 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\bit\\modeling_bit.py', reloading
+2025-10-01 11:14:21 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:24 WARNING:  * Debugger is active!
+2025-10-01 11:14:24 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chameleon\\__init__.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chameleon\\configuration_chameleon.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chameleon\\image_processing_chameleon.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chameleon\\image_processing_chameleon_fast.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chameleon\\modeling_chameleon.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chameleon\\processing_chameleon.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chinese_clip\\__init__.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chinese_clip\\configuration_chinese_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chinese_clip\\feature_extraction_chinese_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chinese_clip\\image_processing_chinese_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chinese_clip\\image_processing_chinese_clip_fast.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chinese_clip\\modeling_chinese_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\chinese_clip\\processing_chinese_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clap\\__init__.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clap\\configuration_clap.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clap\\feature_extraction_clap.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clap\\modeling_clap.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clap\\processing_clap.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\__init__.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\configuration_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\feature_extraction_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\image_processing_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\image_processing_clip_fast.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\modeling_clip.py', reloading
+2025-10-01 11:14:24 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\modeling_flax_clip.py', reloading
+2025-10-01 11:14:25 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\modeling_tf_clip.py', reloading
+2025-10-01 11:14:25 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\processing_clip.py', reloading
+2025-10-01 11:14:25 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\tokenization_clip.py', reloading
+2025-10-01 11:14:25 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clip\\tokenization_clip_fast.py', reloading
+2025-10-01 11:14:25 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clipseg\\__init__.py', reloading
+2025-10-01 11:14:25 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\clipseg\\configuration_clipseg.py', reloading
+2025-10-01 11:14:25 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:27 WARNING:  * Debugger is active!
+2025-10-01 11:14:27 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\csm\\processing_csm.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\ctrl\\__init__.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\ctrl\\configuration_ctrl.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\ctrl\\modeling_ctrl.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\ctrl\\modeling_tf_ctrl.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\ctrl\\tokenization_ctrl.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\cvt\\__init__.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\cvt\\configuration_cvt.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\cvt\\modeling_cvt.py', reloading
+2025-10-01 11:14:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\cvt\\modeling_tf_cvt.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\d_fine\\__init__.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\d_fine\\configuration_d_fine.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\d_fine\\modeling_d_fine.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dab_detr\\__init__.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dab_detr\\configuration_dab_detr.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dab_detr\\modeling_dab_detr.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dac\\__init__.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dac\\configuration_dac.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dac\\feature_extraction_dac.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dac\\modeling_dac.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\__init__.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\configuration_data2vec_audio.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\configuration_data2vec_text.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\configuration_data2vec_vision.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\modeling_data2vec_audio.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\modeling_data2vec_text.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\modeling_data2vec_vision.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\data2vec\\modeling_tf_data2vec_vision.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dbrx\\__init__.py', reloading
+2025-10-01 11:14:28 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dbrx\\configuration_dbrx.py', reloading
+2025-10-01 11:14:28 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:30 WARNING:  * Debugger is active!
+2025-10-01 11:14:30 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\ernie_m\\tokenization_ernie_m.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\gptsan_japanese\\__init__.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\gptsan_japanese\\configuration_gptsan_japanese.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\gptsan_japanese\\modeling_gptsan_japanese.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\gptsan_japanese\\tokenization_gptsan_japanese.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\graphormer\\__init__.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\graphormer\\configuration_graphormer.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\graphormer\\modeling_graphormer.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\jukebox\\__init__.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\jukebox\\configuration_jukebox.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\jukebox\\modeling_jukebox.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\jukebox\\tokenization_jukebox.py', reloading
+2025-10-01 11:14:30 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mctct\\__init__.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mctct\\configuration_mctct.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mctct\\feature_extraction_mctct.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mctct\\modeling_mctct.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mctct\\processing_mctct.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mega\\__init__.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mega\\configuration_mega.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mega\\modeling_mega.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mmbt\\__init__.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mmbt\\configuration_mmbt.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\mmbt\\modeling_mmbt.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\nat\\__init__.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\nat\\configuration_nat.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\nat\\modeling_nat.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\nezha\\__init__.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\nezha\\configuration_nezha.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\nezha\\modeling_nezha.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\open_llama\\__init__.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\open_llama\\configuration_open_llama.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\open_llama\\modeling_open_llama.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\qdqbert\\__init__.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\qdqbert\\configuration_qdqbert.py', reloading
+2025-10-01 11:14:31 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\deprecated\\qdqbert\\modeling_qdqbert.py', reloading
+2025-10-01 11:14:31 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:34 WARNING:  * Debugger is active!
+2025-10-01 11:14:34 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dia\\feature_extraction_dia.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dia\\generation_dia.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dia\\modeling_dia.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dia\\processing_dia.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dia\\tokenization_dia.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\diffllama\\__init__.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\diffllama\\configuration_diffllama.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\diffllama\\modeling_diffllama.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinat\\__init__.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinat\\configuration_dinat.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinat\\modeling_dinat.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinov2\\__init__.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinov2\\configuration_dinov2.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinov2\\modeling_dinov2.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinov2\\modeling_flax_dinov2.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinov2_with_registers\\__init__.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinov2_with_registers\\configuration_dinov2_with_registers.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dinov2_with_registers\\modeling_dinov2_with_registers.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\distilbert\\__init__.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\distilbert\\configuration_distilbert.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\distilbert\\modeling_distilbert.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\distilbert\\modeling_flax_distilbert.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\distilbert\\modeling_tf_distilbert.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\distilbert\\tokenization_distilbert.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\distilbert\\tokenization_distilbert_fast.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\donut\\__init__.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\donut\\configuration_donut_swin.py', reloading
+2025-10-01 11:14:34 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\donut\\feature_extraction_donut.py', reloading
+2025-10-01 11:14:35 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\donut\\image_processing_donut.py', reloading
+2025-10-01 11:14:35 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\donut\\image_processing_donut_fast.py', reloading
+2025-10-01 11:14:35 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\donut\\modeling_donut_swin.py', reloading
+2025-10-01 11:14:35 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\donut\\processing_donut.py', reloading
+2025-10-01 11:14:35 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\dots1\\__init__.py', reloading
+2025-10-01 11:14:35 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:37 WARNING:  * Debugger is active!
+2025-10-01 11:14:37 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\falcon_h1\\__init__.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\falcon_h1\\configuration_falcon_h1.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\falcon_h1\\modeling_falcon_h1.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\falcon_mamba\\__init__.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\falcon_mamba\\configuration_falcon_mamba.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\falcon_mamba\\modeling_falcon_mamba.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fastspeech2_conformer\\__init__.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fastspeech2_conformer\\configuration_fastspeech2_conformer.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fastspeech2_conformer\\modeling_fastspeech2_conformer.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fastspeech2_conformer\\tokenization_fastspeech2_conformer.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flaubert\\__init__.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flaubert\\configuration_flaubert.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flaubert\\modeling_flaubert.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flaubert\\modeling_tf_flaubert.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flaubert\\tokenization_flaubert.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flava\\__init__.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flava\\configuration_flava.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flava\\feature_extraction_flava.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flava\\image_processing_flava.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flava\\image_processing_flava_fast.py', reloading
+2025-10-01 11:14:37 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flava\\modeling_flava.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\flava\\processing_flava.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fnet\\__init__.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fnet\\configuration_fnet.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fnet\\modeling_fnet.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fnet\\tokenization_fnet.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fnet\\tokenization_fnet_fast.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\focalnet\\__init__.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\focalnet\\configuration_focalnet.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\focalnet\\modeling_focalnet.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fsmt\\__init__.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fsmt\\configuration_fsmt.py', reloading
+2025-10-01 11:14:38 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\fsmt\\modeling_fsmt.py', reloading
+2025-10-01 11:14:38 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:40 WARNING:  * Debugger is active!
+2025-10-01 11:14:40 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gpt_neox_japanese\\__init__.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gpt_neox_japanese\\configuration_gpt_neox_japanese.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gpt_neox_japanese\\modeling_gpt_neox_japanese.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gpt_neox_japanese\\tokenization_gpt_neox_japanese.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gpt_sw3\\__init__.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gpt_sw3\\tokenization_gpt_sw3.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gptj\\__init__.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gptj\\configuration_gptj.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gptj\\modeling_flax_gptj.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gptj\\modeling_gptj.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\gptj\\modeling_tf_gptj.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite\\__init__.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite\\configuration_granite.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite\\modeling_granite.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite_speech\\__init__.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite_speech\\configuration_granite_speech.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite_speech\\feature_extraction_granite_speech.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite_speech\\modeling_granite_speech.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granite_speech\\processing_granite_speech.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoe\\__init__.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoe\\configuration_granitemoe.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoe\\modeling_granitemoe.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoehybrid\\__init__.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoehybrid\\configuration_granitemoehybrid.py', reloading
+2025-10-01 11:14:40 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoehybrid\\modeling_granitemoehybrid.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoeshared\\__init__.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoeshared\\configuration_granitemoeshared.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\granitemoeshared\\modeling_granitemoeshared.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\grounding_dino\\__init__.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\grounding_dino\\configuration_grounding_dino.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\grounding_dino\\image_processing_grounding_dino.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\grounding_dino\\image_processing_grounding_dino_fast.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\grounding_dino\\modeling_grounding_dino.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\grounding_dino\\processing_grounding_dino.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\groupvit\\__init__.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\groupvit\\configuration_groupvit.py', reloading
+2025-10-01 11:14:41 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\groupvit\\modeling_groupvit.py', reloading
+2025-10-01 11:14:41 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:44 WARNING:  * Debugger is active!
+2025-10-01 11:14:44 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:44 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\instructblipvideo\\processing_instructblipvideo.py', reloading
+2025-10-01 11:14:44 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\instructblipvideo\\video_processing_instructblipvideo.py', reloading
+2025-10-01 11:14:44 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\internvl\\__init__.py', reloading
+2025-10-01 11:14:44 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\internvl\\configuration_internvl.py', reloading
+2025-10-01 11:14:44 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\internvl\\modeling_internvl.py', reloading
+2025-10-01 11:14:44 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\internvl\\processing_internvl.py', reloading
+2025-10-01 11:14:44 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\internvl\\video_processing_internvl.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\jamba\\__init__.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\jamba\\configuration_jamba.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\jamba\\modeling_jamba.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\janus\\__init__.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\janus\\configuration_janus.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\janus\\image_processing_janus.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\janus\\modeling_janus.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\janus\\processing_janus.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\jetmoe\\__init__.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\jetmoe\\configuration_jetmoe.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\jetmoe\\modeling_jetmoe.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\kosmos2\\__init__.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\kosmos2\\configuration_kosmos2.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\kosmos2\\modeling_kosmos2.py', reloading
+2025-10-01 11:14:45 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\kosmos2\\processing_kosmos2.py', reloading
+2025-10-01 11:14:45 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:48 WARNING:  * Debugger is active!
+2025-10-01 11:14:48 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:48 INFO: login started
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llama4\\configuration_llama4.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llama4\\image_processing_llama4_fast.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llama4\\modeling_llama4.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llama4\\processing_llama4.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava\\__init__.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava\\configuration_llava.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava\\image_processing_llava_fast.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava\\modeling_llava.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava\\processing_llava.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next\\__init__.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next\\configuration_llava_next.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next\\image_processing_llava_next.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next\\image_processing_llava_next_fast.py', reloading
+2025-10-01 11:14:48 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next\\modeling_llava_next.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next\\processing_llava_next.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next_video\\__init__.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next_video\\configuration_llava_next_video.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next_video\\image_processing_llava_next_video.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next_video\\modeling_llava_next_video.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_next_video\\processing_llava_next_video.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_onevision\\__init__.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_onevision\\configuration_llava_onevision.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_onevision\\image_processing_llava_onevision.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_onevision\\image_processing_llava_onevision_fast.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_onevision\\modeling_llava_onevision.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_onevision\\processing_llava_onevision.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\llava_onevision\\video_processing_llava_onevision.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\longformer\\__init__.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\longformer\\configuration_longformer.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\longformer\\modeling_longformer.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\longformer\\modeling_tf_longformer.py', reloading
+2025-10-01 11:14:49 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\longformer\\tokenization_longformer.py', reloading
+2025-10-01 11:14:49 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:52 WARNING:  * Debugger is active!
+2025-10-01 11:14:52 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:52 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mbart\\modeling_mbart.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mbart\\modeling_tf_mbart.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mbart\\tokenization_mbart.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mbart\\tokenization_mbart_fast.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mbart50\\__init__.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mbart50\\tokenization_mbart50.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mbart50\\tokenization_mbart50_fast.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\megatron_bert\\__init__.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\megatron_bert\\configuration_megatron_bert.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\megatron_bert\\modeling_megatron_bert.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mgp_str\\__init__.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mgp_str\\configuration_mgp_str.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mgp_str\\modeling_mgp_str.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mgp_str\\processing_mgp_str.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mgp_str\\tokenization_mgp_str.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mimi\\__init__.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mimi\\configuration_mimi.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mimi\\modeling_mimi.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\minimax\\__init__.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\minimax\\configuration_minimax.py', reloading
+2025-10-01 11:14:53 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\minimax\\modeling_minimax.py', reloading
+2025-10-01 11:14:54 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:14:59 WARNING:  * Debugger is active!
+2025-10-01 11:14:59 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\modernbert_decoder\\__init__.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\modernbert_decoder\\configuration_modernbert_decoder.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\modernbert_decoder\\modeling_modernbert_decoder.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\moonshine\\__init__.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\moonshine\\configuration_moonshine.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\moonshine\\modeling_moonshine.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\moshi\\__init__.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\moshi\\configuration_moshi.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\moshi\\modeling_moshi.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpnet\\__init__.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpnet\\configuration_mpnet.py', reloading
+2025-10-01 11:14:59 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpnet\\modeling_mpnet.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpnet\\modeling_tf_mpnet.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpnet\\tokenization_mpnet.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpnet\\tokenization_mpnet_fast.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpt\\__init__.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpt\\configuration_mpt.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mpt\\modeling_mpt.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mra\\__init__.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mra\\configuration_mra.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mra\\modeling_mra.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mt5\\__init__.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mt5\\configuration_mt5.py', reloading
+2025-10-01 11:15:00 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\mt5\\modeling_flax_mt5.py', reloading
+2025-10-01 11:15:00 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:04 WARNING:  * Debugger is active!
+2025-10-01 11:15:04 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:15:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\opt\\modeling_opt.py', reloading
+2025-10-01 11:15:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\opt\\modeling_tf_opt.py', reloading
+2025-10-01 11:15:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlv2\\__init__.py', reloading
+2025-10-01 11:15:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlv2\\configuration_owlv2.py', reloading
+2025-10-01 11:15:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlv2\\image_processing_owlv2.py', reloading
+2025-10-01 11:15:04 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlv2\\image_processing_owlv2_fast.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlv2\\modeling_owlv2.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlv2\\processing_owlv2.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlvit\\__init__.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlvit\\configuration_owlvit.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlvit\\feature_extraction_owlvit.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlvit\\image_processing_owlvit.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlvit\\image_processing_owlvit_fast.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlvit\\modeling_owlvit.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\owlvit\\processing_owlvit.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\paligemma\\__init__.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\paligemma\\configuration_paligemma.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\paligemma\\modeling_paligemma.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\paligemma\\processing_paligemma.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\patchtsmixer\\__init__.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\patchtsmixer\\configuration_patchtsmixer.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\patchtsmixer\\modeling_patchtsmixer.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\patchtst\\__init__.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\patchtst\\configuration_patchtst.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\patchtst\\modeling_patchtst.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pegasus\\__init__.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pegasus\\configuration_pegasus.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pegasus\\modeling_flax_pegasus.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pegasus\\modeling_pegasus.py', reloading
+2025-10-01 11:15:05 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pegasus\\modeling_tf_pegasus.py', reloading
+2025-10-01 11:15:05 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:08 WARNING:  * Debugger is active!
+2025-10-01 11:15:08 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\prophetnet\\tokenization_prophetnet.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt\\__init__.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt\\configuration_pvt.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt\\image_processing_pvt.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt\\image_processing_pvt_fast.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt\\modeling_pvt.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt_v2\\__init__.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt_v2\\configuration_pvt_v2.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\pvt_v2\\modeling_pvt_v2.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2\\__init__.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2\\configuration_qwen2.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2\\modeling_qwen2.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2\\tokenization_qwen2.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2\\tokenization_qwen2_fast.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_5_vl\\__init__.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_5_vl\\configuration_qwen2_5_vl.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_5_vl\\modeling_qwen2_5_vl.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_5_vl\\processing_qwen2_5_vl.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_audio\\__init__.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_audio\\configuration_qwen2_audio.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_audio\\modeling_qwen2_audio.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_audio\\processing_qwen2_audio.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_moe\\__init__.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_moe\\configuration_qwen2_moe.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_moe\\modeling_qwen2_moe.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_vl\\__init__.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_vl\\configuration_qwen2_vl.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_vl\\image_processing_qwen2_vl.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_vl\\image_processing_qwen2_vl_fast.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_vl\\modeling_qwen2_vl.py', reloading
+2025-10-01 11:15:08 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen2_vl\\processing_qwen2_vl.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen3\\__init__.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen3\\configuration_qwen3.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen3\\modeling_qwen3.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen3_moe\\__init__.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen3_moe\\configuration_qwen3_moe.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\qwen3_moe\\modeling_qwen3_moe.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rag\\__init__.py', reloading
+2025-10-01 11:15:09 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rag\\configuration_rag.py', reloading
+2025-10-01 11:15:09 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:11 WARNING:  * Debugger is active!
+2025-10-01 11:15:11 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rt_detr_v2\\__init__.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rt_detr_v2\\configuration_rt_detr_v2.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rt_detr_v2\\modeling_rt_detr_v2.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rwkv\\__init__.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rwkv\\configuration_rwkv.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\rwkv\\modeling_rwkv.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam\\__init__.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam\\configuration_sam.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam\\image_processing_sam.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam\\image_processing_sam_fast.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam\\modeling_sam.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam\\modeling_tf_sam.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam\\processing_sam.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam_hq\\__init__.py', reloading
+2025-10-01 11:15:11 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam_hq\\configuration_sam_hq.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam_hq\\modeling_sam_hq.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\sam_hq\\processing_samhq.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t\\__init__.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t\\configuration_seamless_m4t.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t\\feature_extraction_seamless_m4t.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t\\modeling_seamless_m4t.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t\\processing_seamless_m4t.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t\\tokenization_seamless_m4t.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t\\tokenization_seamless_m4t_fast.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t_v2\\__init__.py', reloading
+2025-10-01 11:15:12 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\seamless_m4t_v2\\configuration_seamless_m4t_v2.py', reloading
+2025-10-01 11:15:12 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:15 WARNING:  * Debugger is active!
+2025-10-01 11:15:15 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\squeezebert\\configuration_squeezebert.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\squeezebert\\modeling_squeezebert.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\squeezebert\\tokenization_squeezebert.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\squeezebert\\tokenization_squeezebert_fast.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\stablelm\\__init__.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\stablelm\\configuration_stablelm.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\stablelm\\modeling_stablelm.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\starcoder2\\__init__.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\starcoder2\\configuration_starcoder2.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\starcoder2\\modeling_starcoder2.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superglue\\__init__.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superglue\\configuration_superglue.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superglue\\image_processing_superglue.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superglue\\modeling_superglue.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superpoint\\__init__.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superpoint\\configuration_superpoint.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superpoint\\image_processing_superpoint.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\superpoint\\modeling_superpoint.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swiftformer\\__init__.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swiftformer\\configuration_swiftformer.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swiftformer\\modeling_swiftformer.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swiftformer\\modeling_tf_swiftformer.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin\\__init__.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin\\configuration_swin.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin\\modeling_swin.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin\\modeling_tf_swin.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin2sr\\__init__.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin2sr\\configuration_swin2sr.py', reloading
+2025-10-01 11:15:15 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin2sr\\image_processing_swin2sr.py', reloading
+2025-10-01 11:15:16 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin2sr\\image_processing_swin2sr_fast.py', reloading
+2025-10-01 11:15:16 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swin2sr\\modeling_swin2sr.py', reloading
+2025-10-01 11:15:16 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\swinv2\\__init__.py', reloading
+2025-10-01 11:15:16 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:18 WARNING:  * Debugger is active!
+2025-10-01 11:15:18 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\unispeech_sat\\__init__.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\unispeech_sat\\configuration_unispeech_sat.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\unispeech_sat\\modeling_unispeech_sat.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\univnet\\__init__.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\univnet\\configuration_univnet.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\univnet\\feature_extraction_univnet.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\univnet\\modeling_univnet.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\upernet\\__init__.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\upernet\\configuration_upernet.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\upernet\\modeling_upernet.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\video_llava\\__init__.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\video_llava\\configuration_video_llava.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\video_llava\\image_processing_video_llava.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\video_llava\\modeling_video_llava.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\video_llava\\processing_video_llava.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\videomae\\__init__.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\videomae\\configuration_videomae.py', reloading
+2025-10-01 11:15:18 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\videomae\\feature_extraction_videomae.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\videomae\\image_processing_videomae.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\videomae\\modeling_videomae.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vilt\\__init__.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vilt\\configuration_vilt.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vilt\\feature_extraction_vilt.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vilt\\image_processing_vilt.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vilt\\image_processing_vilt_fast.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vilt\\modeling_vilt.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vilt\\processing_vilt.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vipllava\\__init__.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vipllava\\configuration_vipllava.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vipllava\\modeling_vipllava.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vision_encoder_decoder\\__init__.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vision_encoder_decoder\\configuration_vision_encoder_decoder.py', reloading
+2025-10-01 11:15:19 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\vision_encoder_decoder\\modeling_flax_vision_encoder_decoder.py', reloading
+2025-10-01 11:15:19 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:22 WARNING:  * Debugger is active!
+2025-10-01 11:15:22 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2\\processing_wav2vec2.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2\\tokenization_wav2vec2.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_bert\\__init__.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_bert\\configuration_wav2vec2_bert.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_bert\\modeling_wav2vec2_bert.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_bert\\processing_wav2vec2_bert.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_conformer\\__init__.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_conformer\\configuration_wav2vec2_conformer.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_conformer\\modeling_wav2vec2_conformer.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_phoneme\\__init__.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_phoneme\\tokenization_wav2vec2_phoneme.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_with_lm\\__init__.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wav2vec2_with_lm\\processing_wav2vec2_with_lm.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wavlm\\__init__.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wavlm\\configuration_wavlm.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\wavlm\\modeling_wavlm.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\__init__.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\configuration_whisper.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\feature_extraction_whisper.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\modeling_flax_whisper.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\modeling_tf_whisper.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\modeling_whisper.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\processing_whisper.py', reloading
+2025-10-01 11:15:22 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\tokenization_whisper.py', reloading
+2025-10-01 11:15:23 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\whisper\\tokenization_whisper_fast.py', reloading
+2025-10-01 11:15:23 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\x_clip\\__init__.py', reloading
+2025-10-01 11:15:23 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\x_clip\\configuration_x_clip.py', reloading
+2025-10-01 11:15:23 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\transformers\\models\\x_clip\\modeling_x_clip.py', reloading
+2025-10-01 11:15:23 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:26 WARNING:  * Debugger is active!
+2025-10-01 11:15:26 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\tzdata\\__init__.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uritemplate\\__init__.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uritemplate\\api.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uritemplate\\template.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uri_template\\__init__.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uri_template\\expansions.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uri_template\\uritemplate.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uri_template\\variable.py', reloading
+2025-10-01 11:15:26 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\__init__.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\_collections.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\connectionpool.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\filepost.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\poolmanager.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\response.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\request.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\retry.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\timeout.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uvicorn\\__init__.py', reloading
+2025-10-01 11:15:27 INFO:  * Detected change in 'C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\uvicorn\\config.py', reloading
+2025-10-01 11:15:27 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:15:31 WARNING:  * Debugger is active!
+2025-10-01 11:15:31 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:16:17 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-01 11:16:17 INFO: [33mPress CTRL+C to quit[0m
+2025-10-01 11:16:17 INFO:  * Restarting with watchdog (windowsapi)
+2025-10-01 11:16:20 WARNING:  * Debugger is active!
+2025-10-01 11:16:20 INFO:  * Debugger PIN: 143-190-272
+2025-10-01 11:16:31 INFO: login started
+2025-10-01 11:16:41 INFO: 127.0.0.1 - - [01/Oct/2025 11:16:41] "POST /webhook/538eace6-d6fe-408b-8b83-e279ba8d48de HTTP/1.1" 200 -
+2025-10-01 11:16:41 INFO: 127.0.0.1 - - [01/Oct/2025 11:16:41] "GET /chat?username=MC%20DONALDS HTTP/1.1" 200 -
+2025-10-01 11:16:41 INFO: 127.0.0.1 - - [01/Oct/2025 11:16:41] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-01 11:17:11 INFO: 127.0.0.1 - - [01/Oct/2025 11:17:11] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:18:31 INFO: 127.0.0.1 - - [01/Oct/2025 11:18:31] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:19:24 INFO: 127.0.0.1 - - [01/Oct/2025 11:19:24] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:22:04 INFO: 127.0.0.1 - - [01/Oct/2025 11:22:04] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:27:41 INFO: 127.0.0.1 - - [01/Oct/2025 11:27:41] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:29:50 INFO: 127.0.0.1 - - [01/Oct/2025 11:29:50] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:49:38 INFO: 127.0.0.1 - - [01/Oct/2025 11:49:38] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:53:31 INFO: 127.0.0.1 - - [01/Oct/2025 11:53:31] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:54:37 INFO: 127.0.0.1 - - [01/Oct/2025 11:54:37] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:54:56 INFO: 127.0.0.1 - - [01/Oct/2025 11:54:56] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:55:22 INFO: 127.0.0.1 - - [01/Oct/2025 11:55:22] "POST /send HTTP/1.1" 200 -
+2025-10-01 11:55:46 INFO: 127.0.0.1 - - [01/Oct/2025 11:55:46] "POST /send HTTP/1.1" 200 -
+2025-10-01 12:00:34 INFO:  * Detected change in 'C:\\Users\\USER\\Desktop\\server\\server.py', reloading
+2025-10-01 12:00:34 INFO:  * Detected change in 'C:\\Users\\USER\\Desktop\\server\\assistantn8n\\server.py', reloading
+2025-10-01 12:00:34 INFO:  * Detected change in 'C:\\Users\\USER\\Desktop\\server\\assistantn8n\\server.py', reloading
+2025-10-01 12:00:36 INFO:  * Restarting with watchdog (windowsapi)
